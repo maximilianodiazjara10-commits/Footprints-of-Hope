@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Footprints of Hope | Rescate Animal</title>
+<style>
+:root {
+  --pink: #ed8ba9;
+  --dark: #573b32;
+  --cream: #fff8ef;
+  --brown: #a8785d;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', sans-serif;
+  color: var(--dark);
+  background: var(--cream);
+}
+header {
+  background: white;
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px #573b3215;
+}
+.logo { font-size: 23px; font-weight: bold; color: var(--dark); }
+.logo span { color: var(--pink); }
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  margin: 0 9px;
+  font-weight: bold;
+}
+nav a:hover { color: var(--pink); }
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(135deg,#ffe4ec,#fff2d9);
+}
+.hero h1 { font-size: clamp(38px,7vw,65px); margin: 0; }
+.hero h1 span { color: #d76f91; }
+.hero p { font-size: 19px; max-width: 620px; margin: 20px auto; line-height: 1.6; }
+.btn {
+  display: inline-block;
+  background: #dc7897;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+.btn:hover { background: #bd5879; }
+section { padding: 65px 8%; text-align: center; }
+h2 { font-size: 34px; margin-bottom: 15px; }
+.intro { max-width: 700px; margin: auto; line-height: 1.8; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: 0 5px 18px #573b3210;
+}
+.pet { font-size: 65px; }
+.card h3 { margin-bottom: 8px; }
+.soft { background: #fff0f3; }
+.help-card { background: #fff; }
+.help-card p { line-height: 1.6; }
+form {
+  max-width: 520px;
+  margin: 30px auto 0;
+  display: grid;
+  gap: 14px;
+}
+input, textarea, select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e7c9c8;
+  border-radius: 12px;
+  font: inherit;
+  background: white;
+}
+textarea { min-height: 110px; }
+footer {
+  text-align: center;
+  background: var(--dark);
+  color: white;
+  padding: 35px 15px;
+  line-height: 1.8;
+}
+footer span { color: #ffb6ca; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🐾 Footprints <span>of Hope</span></div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#adopcion">Adopción</a>
+    <a href="#ayudar">Ayudar</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<div class="hero" id="inicio">
+  <h1>Footprints <span>of Hope</span> 🐾</h1>
+  <p>Pequeñas huellas, grandes historias.
+  Ayudamos a perros y gatos abandonados a encontrar
+  una familia que los ame para siempre.</p>
+  <a class="btn" href="#adopcion">Quiero adoptar ❤️</a>
+</div>
+
+<section id="nosotros">
+  <h2>💗 ¿Quiénes somos?</h2>
+  <p class="intro">
+    Somos Footprints of Hope, una fundación dedicada al
+    rescate y protección de animales en situación de calle.
+    Nuestro objetivo es entregarles alimento, cuidados,
+    atención veterinaria y mucho cariño, para que puedan
+    comenzar una nueva vida en un hogar seguro.
+  </p>
+</section>
+
+<section class="soft" id="adopcion">
+  <h2>🐶 Encuentra a tu nuevo amigo</h2>
+  <p class="intro">Cada animal merece una segunda oportunidad.
+  ¡Quizás aquí esté tu nuevo compañero!</p>
+  <div class="cards">
+    <div class="card">
+      <div class="pet">🐶</div>
+      <h3>Max</h3>
+      <p>Perrito cariñoso que busca una familia llena de amor.</p>
+      <a class="btn" href="#contacto">Consultar adopción</a>
+    </div>
+    <div class="card">
+      <div class="pet">🐱</div>
+      <h3>Luna</h3>
+      <p>Gatita tierna y juguetona que espera un hogar.</p>
+      <a class="btn" href="#contacto">Consultar adopción</a>
+    </div>
+    <div class="card">
+      <div class="pet">🐕</div>
+      <h3>Toby</h3>
+      <p>Un compañero alegre que necesita una nueva oportunidad.</p>
+      <a class="btn" href="#contacto">Consultar adopción</a>
+    </div>
+  </div>
+  <p><small>Estos son personajes de ejemplo para mostrar cómo funcionaría la sección.</small></p>
+</section>
+
+<section id="ayudar">
+  <h2>🐾 ¡Tú también puedes ayudar!</h2>
+  <div class="cards">
+    <div class="card help-card">
+      <div class="pet">🏡</div>
+      <h3>Adopta</h3>
+      <p>Ofrece un hogar responsable y lleno de cariño.</p>
+    </div>
+    <div class="card help-card">
+      <div class="pet">🤝</div>
+      <h3>Sé voluntario</h3>
+      <p>Ayúdanos con los rescates y las campañas de adopción.</p>
+    </div>
+    <div class="card help-card">
+      <div class="pet">🦴</div>
+      <h3>Dona</h3>
+      <p>Colabora con alimentos, mantas y artículos para mascotas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="contacto">
+  <h2>💌 ¡Hablemos!</h2>
+  <p>¿Quieres adoptar, ayudar o conocer más sobre nuestra fundación?</p>
+  <form id="contactForm">
+    <input type="text" placeholder="Tu nombre" required>
+    <input type="email" placeholder="Tu correo electrónico" required>
+    <select required>
+      <option value="">¿Cómo quieres ayudar?</option>
+      <option>Quiero adoptar</option>
+      <option>Quiero ser voluntario</option>
+      <option>Quiero donar</option>
+      <option>Quiero más información</option>
+    </select>
+    <textarea placeholder="Escribe tu mensaje..." required></textarea>
+    <button class="btn" type="submit">Enviar mensaje 💗</button>
+  </form>
+  <p id="notice" aria-live="polite"></p>
+</section>
+
+<footer>
+  <h2>🐾 Footprints of Hope</h2>
+  <p>Adopta • Ayuda • Cambia una vida</p>
+  <p>❤️ Cada huella cuenta, cada vida importa.</p>
+  <span>© 2026 Footprints of Hope</span>
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  document.getElementById('notice').textContent =
+    '¡Gracias por querer ayudar! Este formulario es una demostración y aún no envía mensajes.';
+  this.reset();
+});
+</script>
+
+</body>
+</html>
